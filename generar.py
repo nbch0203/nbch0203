@@ -65,6 +65,8 @@ def pedir_datos():
 def proyectos_con_codigo(usuario):
     proyectos = []
     for repo in usuario["repositories"]["nodes"]:
+        if repo["name"] == USUARIO:  # este mismo repo no es un proyecto
+            continue
         lenguajes = {a["node"]["name"]: (a["size"], a["node"]["color"] or "#8b949e")
                      for a in repo["languages"]["edges"] if a["node"]["name"] not in IGNORADOS}
         if lenguajes:
