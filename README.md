@@ -1,14 +1,28 @@
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/nbcx.hd) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nixon-cruz-19a078268/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nixonbcruzh@gmail.com) 
+<!-- ciudad -->
+<a href="https://github.com/nbch0203?tab=repositories"><img src="assets/cielo.svg" width="99.9%" align="top" alt="Nixon Cruz"></a><br><a href="https://github.com/nbch0203/DAM" title="DAM: Java 100 %"><img src="assets/edificio-1.svg" width="11.1%" align="top" alt="DAM: Java 100 %" title="DAM: Java 100 %"></a><a href="https://github.com/nbch0203/Portfolio" title="Portfolio: Astro 100 %"><img src="assets/edificio-2.svg" width="11.1%" align="top" alt="Portfolio: Astro 100 %" title="Portfolio: Astro 100 %"></a><a href="https://github.com/nbch0203/App-Cine" title="App-Cine: C# 100 %"><img src="assets/edificio-3.svg" width="11.1%" align="top" alt="App-Cine: C# 100 %" title="App-Cine: C# 100 %"></a><a href="https://github.com/nbch0203/TFG-DAM" title="TFG-DAM: Vue 40 %, Java 37 %, JavaScript 23 %"><img src="assets/edificio-4.svg" width="11.1%" align="top" alt="TFG-DAM: Vue 40 %, Java 37 %, JavaScript 23 %" title="TFG-DAM: Vue 40 %, Java 37 %, JavaScript 23 %"></a><a href="https://github.com/nbch0203/Cine_Web_App" title="Cine_Web_App: Vue 69 %, JavaScript 31 %"><img src="assets/edificio-5.svg" width="11.1%" align="top" alt="Cine_Web_App: Vue 69 %, JavaScript 31 %" title="Cine_Web_App: Vue 69 %, JavaScript 31 %"></a><a href="https://github.com/nbch0203/Addon-Castellano" title="Addon-Castellano: JavaScript 100 %"><img src="assets/edificio-6.svg" width="11.1%" align="top" alt="Addon-Castellano: JavaScript 100 %" title="Addon-Castellano: JavaScript 100 %"></a><a href="https://github.com/nbch0203/Visualizador-agentes" title="Visualizador-agentes: TypeScript 99 %, JavaScript 1 %"><img src="assets/edificio-7.svg" width="11.1%" align="top" alt="Visualizador-agentes: TypeScript 99 %, JavaScript 1 %" title="Visualizador-agentes: TypeScript 99 %, JavaScript 1 %"></a><a href="https://github.com/nbch0203/Monitor-Brightness" title="Monitor-Brightness: Python 100 %"><img src="assets/edificio-8.svg" width="11.1%" align="top" alt="Monitor-Brightness: Python 100 %" title="Monitor-Brightness: Python 100 %"></a><a href="https://github.com/nbch0203/Keyvora" title="Keyvora: Kotlin 40 %, Rust 30 %, TypeScript 26 %, JavaScript 3 %, Python 1 %"><img src="assets/edificio-9.svg" width="11.1%" align="top" alt="Keyvora: Kotlin 40 %, Rust 30 %, TypeScript 26 %, JavaScript 3 %, Python 1 %" title="Keyvora: Kotlin 40 %, Rust 30 %, TypeScript 26 %, JavaScript 3 %, Python 1 %"></a>
+<!-- /ciudad -->
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=nbch0203&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=nbch0203&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=nbch0203&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+# Hola, soy Nixon 👋
 
----
-[![](https://visitcount.itsvg.in/api?id=nbch0203&icon=0&color=0)](https://visitcount.itsvg.in)
+**Desarrollador de aplicaciones multiplataforma** en Madrid. Hago apps móviles, web y de escritorio, y vengo del mundo de los sistemas y las redes.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[Portfolio](https://portfolio-nbch0203s-projects.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nixon-cruz-19a078268/) · [Email](mailto:nixonbcruzh@gmail.com)
+
+## Proyectos destacados
+
+- [**Keyvora**](https://github.com/nbch0203/Keyvora): gestor de contraseñas cifrado para Android y navegador, con autorrelleno y sincronización opcional. *Rust, Kotlin, TypeScript*
+- [**SchoolSafeTrack**](https://github.com/nbch0203/TFG-DAM): seguimiento en tiempo real del transporte escolar para familias, conductores y centros (TFG). *Java, Vue, Docker*
+- [**Visualizador de agentes**](https://github.com/nbch0203/Visualizador-agentes): oficina pixel-art para ver en vivo tus sesiones de Claude Code. *TypeScript*
+- [**Control de Brillo**](https://github.com/nbch0203/Monitor-Brightness): app de Windows que ajusta el brillo de los monitores, también según la posición del sol. *Python*
+
+## Tecnologías
+
+- **Lenguajes:** <!-- lenguajes -->JavaScript, Java, TypeScript, Python, C#, Kotlin, Rust, SQL, Bash<!-- /lenguajes -->
+- **Web y backend:** Vue, Astro, Spring Boot, Node.js
+- **Datos e infraestructura:** MySQL, DynamoDB, Docker, AWS, Nginx, Git
+
+## En números
+
+![Contribuciones, proyectos y reparto de lenguajes](assets/datos.svg)
+
+<sub>En la ciudad, cada edificio es un proyecto y sus ventanas, los lenguajes que usa; cuanto más código, más alto. Pulsa uno para abrirlo. En los porcentajes, cada proyecto pesa lo mismo y no cuento HTML, CSS ni scripts. Se actualiza solo cada día con [este script](generar.py).</sub>
