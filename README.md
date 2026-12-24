@@ -17,7 +17,7 @@
 
 ## Tecnologías
 
-- **Lenguajes:** <!-- lenguajes -->Python, JavaScript, Java, TypeScript, C#, Kotlin, Rust, SQL, Bash<!-- /lenguajes -->
+- **Lenguajes:** <!-- lenguajes -->JavaScript, Java, TypeScript, Python, C#, Kotlin, Rust, SQL, Bash<!-- /lenguajes -->
 - **Web y backend:** Vue, Astro, Spring Boot, Node.js
 - **Datos e infraestructura:** MySQL, DynamoDB, Docker, AWS, Nginx, Git
 
