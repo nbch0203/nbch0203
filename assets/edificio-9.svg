@@ -8,7 +8,7 @@ text{font-family:C,Consolas,monospace}
 <g clip-path="url(#b)">
 <rect x="0" y="0" width="840" height="400" fill="url(#g)"/>
 <rect x="0" y="332" width="840" height="68" fill="var(--edificio)"/>
-<rect x="763.333" y="259" width="60" height="73" fill="var(--edificio)"/>
+<rect x="763.333" y="246" width="60" height="86" fill="var(--edificio)"/>
 <rect x="769.333" y="319" width="9" height="9" fill="#f1e05a" class="v" style="animation-delay:0.64s"/>
 <rect x="782.333" y="319" width="9" height="9" fill="#f1e05a" class="v" style="animation-delay:0.67s"/>
 <rect x="795.333" y="319" width="9" height="9" fill="#f1e05a" class="v" style="animation-delay:0.69s"/>
@@ -29,6 +29,10 @@ text{font-family:C,Consolas,monospace}
 <rect x="782.333" y="267" width="9" height="9" fill="#f1e05a" class="v" style="animation-delay:1.06s"/>
 <rect x="795.333" y="267" width="9" height="9" fill="#f1e05a" class="v" style="animation-delay:1.09s"/>
 <rect x="808.333" y="267" width="9" height="9" fill="#f1e05a" class="v" style="animation-delay:1.11s"/>
+<rect x="769.333" y="254" width="9" height="9" fill="#f1e05a" class="v" style="animation-delay:1.14s"/>
+<rect x="782.333" y="254" width="9" height="9" fill="#f1e05a" class="v" style="animation-delay:1.17s"/>
+<rect x="795.333" y="254" width="9" height="9" fill="#7355dd" class="v" style="animation-delay:1.19s"/>
+<rect x="808.333" y="254" width="9" height="9" fill="#7355dd" class="v" style="animation-delay:1.22s"/>
 <text x="793.333" y="352" fill="var(--rotulo)" font-size="11" text-anchor="middle">dj for mochy</text>
 <text x="793.333" y="368" fill="var(--rotulo2)" font-size="10.5" text-anchor="middle">JavaScript</text>
 </g>
